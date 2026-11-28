@@ -1,0 +1,61 @@
+{
+  "name": "@dogejs/webtools",
+  "version": "0.5.1",
+  "description": "Static browser utilities for Dogecoin layer 1: transaction decoder and builder, multisig coordinator.",
+  "keywords": [
+    "dogecoin",
+    "doge",
+    "transaction-decoder",
+    "multisig",
+    "psbt",
+    "tools"
+  ],
+  "homepage": "https://dogejs.com/tools/",
+  "bugs": {
+    "url": "https://github.com/DogeJS-Dev/browser-utilities/issues",
+    "email": "hello@dogejs.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DogeJS-Dev/browser-utilities.git"
+  },
+  "author": "DogeJS contributors <hello@dogejs.com> (https://dogejs.com/)",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p .",
+    "gen:samples": "vite-node scripts/gen-samples.ts",
+    "build:site": "node build.mjs --site"
+  },
+  "dependencies": {
+    "@dogejs/backends": "github:DogeJS-Dev/backends#v0.3.0",
+    "@dogejs/core": "github:DogeJS-Dev/core#v0.4.1"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.24.0",
+    "jsdom": "^25.0.0",
+    "typescript": "^5.6.0",
+    "vite-node": "^2.1.0",
+    "vitest": "^2.1.0"
+  },
+  "private": true,
+  "files": [
+    "build.mjs",
+    "pages",
+    "src",
+    "static",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
