@@ -43,6 +43,7 @@ export const header = (up) => `<header class="top" id="site-top">
     <nav class="mainnav" id="site-nav" aria-label="Main">
       <ul class="nav-list">
         <li class="nav-solo"><a class="nav-top" href="${up}shop/">Shop</a></li>
+        <li class="nav-solo nav-xli"><a class="nav-top nav-x" href="${up}x/"><svg viewBox="0 0 1200 1227" aria-hidden="true"><path d="M714.163 519.284L1160.89 0H1055.03L667.137 450.887L357.328 0H0L468.492 681.821L0 1226.37H105.866L515.491 750.218L842.672 1226.37H1200L714.137 519.284H714.163ZM569.165 687.828L521.697 619.934L144.011 79.6944H306.615L611.412 515.685L658.88 583.579L1055.08 1150.3H892.476L569.165 687.854V687.828Z"/></svg>Doge on X</a></li>
         <li class="nav-dd">
           <details>
             <summary class="nav-top">Apps<svg class="nav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
@@ -104,11 +105,15 @@ export const footer = (up) => `<div class="artband" role="presentation"></div>
         <ul><li><a href="${up}start/">Get started</a></li><li><a href="${up}pay/">Pay button</a></li><li><a href="${up}signin/">Sign in with Doge</a></li><li><a href="${up}tools/" aria-current="page">Browser utilities</a></li><li><a href="${up}cli/">Command line</a></li><li><a href="${up}core/">Core SDK</a></li><li><a href="${up}backends/">Backends</a></li><li><a href="${up}node/">Light node</a></li></ul>
       </div>
       <div class="foot-col">
+        <h2 class="foot-h">Doge on X</h2>
+        <ul><li><a href="${up}x/">All X tools</a></li><li><a href="${up}x/tip/">X tip jar</a></li><li><a href="${up}x/proof/">Prove your address</a></li><li><a href="${up}x/price/">Price it in DOGE</a></li><li><a href="${up}x/wow/">Doge-speak maker</a></li><li><a href="${up}x/profile/">Header and avatar</a></li><li><a href="${up}x/giveaway/">Giveaway picker</a></li></ul>
+      </div>
+      <div class="foot-col">
         <h2 class="foot-h">Project</h2>
         <ul><li><a href="https://github.com/DogeJS-Dev">GitHub</a></li><li><a href="mailto:hello@dogejs.com">hello@dogejs.com</a></li><li><a href="${up}#dogecoin">What is Dogecoin?</a></li></ul>
       </div>
     </nav>
-    <p class="foot-fine">DogeJS is an independent community project. It is not affiliated with the Dogecoin Foundation or any other Dogecoin organisation.</p>
+    <p class="foot-fine">DogeJS is an independent community project. It is not affiliated with the Dogecoin Foundation or any other Dogecoin organisation.<span class="foot-x">Independent project. Not affiliated with X Corp.</span></p>
   </div>
 </footer>`;
 // END site chrome
