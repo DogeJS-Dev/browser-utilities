@@ -61,7 +61,7 @@ describe('every tool page', () => {
         expect(d.querySelector('header.top nav a[aria-current="page"]')).not.toBeNull();
         expect(d.querySelector('footer')).not.toBeNull();
         expect(d.querySelector('main#top.ui')).not.toBeNull();
-        expect(d.querySelector('.u-pagehead h1')).not.toBeNull();
+        expect(d.querySelector('.u-pagehead h1, .pr-hero h1')).not.toBeNull();
         expect(d.querySelector('link[href$="ui.css"]')).not.toBeNull();
         expect(d.querySelector('#limits, .phero, .sticker, .note.danger, .safetybar')).toBeNull();
         expect(html(slug)).not.toMatch(/not audited|never paste private keys|experimental/i);

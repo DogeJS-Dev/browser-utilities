@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The tools index (`/tools/`) uses the product pattern: a hero and one feature row per utility with a screenshot and an Open button. `shell()` accepts `hero` (a function returning the page head) and then loads `product.css`. The five tool pages are unchanged.
+
 ## 0.5.2
 
 - Every tool page gains a compact "About this tool" section below the tool: what it does, the formats it accepts, the checks it performs, privacy (it runs in the browser) and self-hosting. The text lives in `pages/about.mjs`.

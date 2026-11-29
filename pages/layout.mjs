@@ -43,7 +43,7 @@ export const header = (up) => `<header class="top" id="site-top">
     <nav class="mainnav" id="site-nav" aria-label="Main">
       <ul class="nav-list">
         <li class="nav-solo"><a class="nav-top" href="${up}shop/">Shop</a></li>
-        <li class="nav-solo nav-xli"><a class="nav-top nav-x" href="${up}x/"><svg viewBox="0 0 1200 1227" aria-hidden="true"><path d="M714.163 519.284L1160.89 0H1055.03L667.137 450.887L357.328 0H0L468.492 681.821L0 1226.37H105.866L515.491 750.218L842.672 1226.37H1200L714.137 519.284H714.163ZM569.165 687.828L521.697 619.934L144.011 79.6944H306.615L611.412 515.685L658.88 583.579L1055.08 1150.3H892.476L569.165 687.854V687.828Z"/></svg>Doge on X</a></li>
+        <li class="nav-solo nav-xli"><a class="nav-top nav-x" href="${up}x/"><span>Doge on</span><svg viewBox="0 0 1200 1227" role="img" aria-label="X"><path d="M714.163 519.284L1160.89 0H1055.03L667.137 450.887L357.328 0H0L468.492 681.821L0 1226.37H105.866L515.491 750.218L842.672 1226.37H1200L714.137 519.284H714.163ZM569.165 687.828L521.697 619.934L144.011 79.6944H306.615L611.412 515.685L658.88 583.579L1055.08 1150.3H892.476L569.165 687.854V687.828Z"/></svg></a></li>
         <li class="nav-dd">
           <details>
             <summary class="nav-top">Apps<svg class="nav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
@@ -113,7 +113,7 @@ export const footer = (up) => `<div class="artband" role="presentation"></div>
         <ul><li><a href="https://github.com/DogeJS-Dev">GitHub</a></li><li><a href="mailto:hello@dogejs.com">hello@dogejs.com</a></li><li><a href="${up}#dogecoin">What is Dogecoin?</a></li></ul>
       </div>
     </nav>
-    <p class="foot-fine">Do only good everyday &copy; 2026 Much Strategy<span class="foot-x">Independent project. Not affiliated with X Corp.</span></p>
+    <p class="foot-fine">Do only good everyday &copy; 2026 Much Strategy</p>
   </div>
 </footer>`;
 // END site chrome
@@ -152,7 +152,8 @@ export function shell(p) {
 <link rel="icon" href="${up}images/favicon.png">
 <link rel="stylesheet" href="${FONTS_CSS}">
 <link rel="stylesheet" href="${up}styles.css">
-<link rel="stylesheet" href="${up}ui.css">
+<link rel="stylesheet" href="${up}ui.css">${p.hero ? `
+<link rel="stylesheet" href="${up}product.css">` : ''}
 <link rel="stylesheet" href="${toolsRoot}tools.css">
 </head>
 <body>
@@ -162,14 +163,14 @@ ${header(up)}
 
 <main id="top" class="ui">
 
-<div class="u-pagehead">
+${p.hero ? p.hero(crumbs) : `<div class="u-pagehead">
   <div class="u-wrap">
     <p class="u-crumbs">${crumbs}</p>
     <h1>${esc(p.h1)}</h1>
     <p class="u-lead">${p.lead}</p>
     <p class="t-quiet">${p.quiet ?? 'Runs entirely in your browser.'}</p>
   </div>
-</div>
+</div>`}
 
 ${p.body}
 
