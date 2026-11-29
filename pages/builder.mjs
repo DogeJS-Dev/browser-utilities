@@ -1,3 +1,4 @@
+import { about } from './about.mjs';
 import { BUILDER_CONNECT, actions, dropZone, field, segmented } from './layout.mjs';
 
 export default {
@@ -84,6 +85,7 @@ export default {
         <li>A loaded endpoint can hide coins or list spent ones. The page verifies each coin against its previous transaction, but cannot know it is still unspent.</li>
       </ul>
     </section>
+    ${about('builder')}
   </div>
 </div>`,
 };

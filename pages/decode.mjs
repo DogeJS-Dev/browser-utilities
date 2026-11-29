@@ -1,3 +1,4 @@
+import { about } from './about.mjs';
 import { actions, dropZone, field, segmented } from './layout.mjs';
 
 export default {
@@ -39,6 +40,7 @@ export default {
         <li><strong>Strict input</strong>: odd characters, truncated data, extra bytes, non-canonical lengths and SegWit encodings are refused with the reason.</li>
       </ul>
     </section>
+    ${about('decode')}
   </div>
 </div>`,
 };

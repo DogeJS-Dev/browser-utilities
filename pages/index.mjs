@@ -7,13 +7,13 @@ const ALT = {
   builder: 'The transaction builder with one coin and one payment, and a live summary of totals, fee and fee guard.',
   units: 'The units and fees tool converting 12.5 DOGE to koinu, with a fee calculator and a bar.',
 };
-const SIZE = { decode: [900, 600], address: [900, 550], multisig: [900, 600], builder: [900, 600], units: [900, 600] };
+const SIZE = { decode: [2200, 888], address: [2200, 948], multisig: [2200, 888], builder: [2200, 840], units: [2200, 888] };
 
 const cards = TOOLS.map((t) => {
   const [w, h] = SIZE[t.slug];
   return `<a class="u-card u-product" href="${t.slug}/#sample">
-        <div class="shot"><div class="u-browser"><img src="../images/shots/tools-${t.slug}-desktop.webp" alt="${ALT[t.slug]}" width="${w}" height="${h}" loading="lazy"></div></div>
-        <div class="body"><h2>${t.name}</h2><p>${t.short}</p><span class="u-link">Open with an example</span></div>
+        <div class="shot"><div class="u-browser"><img src="../images/shots/y-tools-${t.slug}.webp" alt="${ALT[t.slug]}" width="${w}" height="${h}" loading="lazy"></div></div>
+        <div class="body"><h2>${t.name}</h2><p>${t.short}</p><span class="u-btn sm" aria-hidden="true">Open</span><span class="sr-only">Open ${t.name} with an example</span></div>
       </a>`;
 }).join('\n      ');
 

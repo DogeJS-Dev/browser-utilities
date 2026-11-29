@@ -1,3 +1,4 @@
+import { about } from './about.mjs';
 import { actions, field } from './layout.mjs';
 
 export default {
@@ -55,6 +56,7 @@ export default {
       <p>The fee for a size is <code>rate &times; bytes / 1000</code>, rounded down, at least 1 koinu. Since Core 1.14.5 there is no rounding up to whole kilobytes. Each output below the soft dust limit makes a default node require 0.01 DOGE more fee.</p>
       <p><strong>Koinu</strong> is the smallest unit, 0.00000001 DOGE. All arithmetic here uses whole numbers, because floating point cannot store amounts like 0.1 exactly.</p>
     </section>
+    ${about('units')}
   </div>
 </div>`,
 };

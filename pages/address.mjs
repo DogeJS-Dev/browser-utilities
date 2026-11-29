@@ -1,3 +1,4 @@
+import { about } from './about.mjs';
 import { actions, field } from './layout.mjs';
 
 export default {
@@ -56,6 +57,7 @@ export default {
         <li><strong>Signed messages</strong> use the format of Dogecoin Core&rsquo;s <code>signmessage</code> and work for ordinary (P2PKH) addresses.</li>
       </ul>
     </section>
+    ${about('address')}
   </div>
 </div>`,
 };

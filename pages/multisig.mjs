@@ -1,3 +1,4 @@
+import { about } from './about.mjs';
 import { actions, dropZone, field, segmented } from './layout.mjs';
 
 export default {
@@ -88,6 +89,7 @@ export default {
         <li>Build the transaction in the <a href="../builder/">builder</a>, sign it elsewhere, then combine the copies here.</li>
       </ul>
     </section>
+    ${about('multisig')}
   </div>
 </div>`,
 };

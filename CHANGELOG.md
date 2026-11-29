@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.2
+
+- Every tool page gains a compact "About this tool" section below the tool: what it does, the formats it accepts, the checks it performs, privacy (it runs in the browser) and self-hosting. The text lives in `pages/about.mjs`.
+- The tools index shows fresh screenshots and an "Open" button on each tool card.
+- No change to the tools, the bundles or the Content Security Policy of any page (still no inline styles or scripts).
+
 ## 0.5.1
 
 - Decoder: an unsigned or partly signed file or PSBT is no longer reported as "A signature does not verify" (its empty signatures were being checked). It now reads "Unsigned transaction" or "Partly signed". "Signatures per input" is summarised ("0/1 on 40 inputs") when there are more than 8 inputs.
