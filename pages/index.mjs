@@ -25,11 +25,20 @@ const frame = (t, hero) => {
   const [w, h] = SIZE[t.slug];
   return `<div class="pr-browser"><div class="pr-bar"><i></i><i></i><i></i><span>dogejs.com/tools/${t.slug}/</span></div><img src="../images/shots/y-tools-${t.slug}.webp" alt="${ALT[t.slug]}" width="${w}" height="${h}"${hero ? '' : ' loading="lazy"'}></div>`;
 };
+/** The "Doge says" helper (site/product.css, .pr-says): a round guide with a speech bubble. Plain text only; the avatar is decorative. */
+const says = (text, { link, variant = '' } = {}) => {
+  const size = variant.includes('top') ? 72 : variant.includes('in') ? 44 : 56;
+  return `<aside class="pr-says ${variant}" aria-label="Doge says"><img class="pr-says-av" src="../images/doge-helper.webp" alt="" width="${size}" height="${size}" loading="lazy" decoding="async"><div class="pr-says-b"><p>${text}</p>${link ? `<a class="pr-says-go" href="${link[0]}">${link[1]}</a>` : ''}</div></aside>`;
+};
+const HINTS = {
+  address: says('A changed character fails the checksum, so this is a quick way to check an address when a typo worries you.', { variant: 'in' }),
+  builder: says('Look at the live summary before you export: it shows the totals, the fee and a fee guard. Very handy.', { variant: 'in r' }),
+};
 const rows = TOOLS.map((t) => {
   const [head, text, bullets] = ROWS[t.slug];
   return `      <article class="pr-row" id="${t.slug}">
         <div class="pr-row-vis">${frame(t, false)}</div>
-        <div class="pr-row-text"><h3>${head}</h3><p>${text}</p><ul class="pr-ticks">${bullets.map((b) => `<li>${b}</li>`).join('')}</ul><p class="pr-cta"><a class="u-btn" href="${t.slug}/">Open ${t.name}</a></p></div>
+        <div class="pr-row-text"><h3>${head}</h3><p>${text}</p><ul class="pr-ticks">${bullets.map((b) => `<li>${b}</li>`).join('')}</ul><p class="pr-cta"><a class="u-btn" href="${t.slug}/">Open ${t.name}</a></p>${HINTS[t.slug] || ''}</div>
       </article>`;
 }).join('\n');
 
@@ -52,7 +61,9 @@ export default {
     <div class="pr-hero-vis">${frame(TOOLS[0], true)}</div>
   </div>
 </section>`,
-  body: `<section class="pr-sec" id="tools" aria-labelledby="h-tools">
+  body: `<div class="u-wrap pr-says-wrap">${says('Like this? Paste a transaction into the decoder and read it.', { variant: 'top', link: ['decode/', 'Open the decoder'] })}</div>
+
+<section class="pr-sec" id="tools" aria-labelledby="h-tools">
   <div class="u-wrap">
     <div class="pr-head"><h2 id="h-tools">Five utilities, each does one thing</h2></div>
     <div class="pr-feats">
