@@ -78,7 +78,7 @@ The details, the file formats and the safety rules are in [docs/REFERENCE.md](do
 
 ## Status
 
-Version 0.5.2, and the package is private. It has had no external security review. It is tested with unit tests in jsdom and checked in headless Chrome. The builder's optional endpoint has only been tried against fakes, and nothing has been run against the real Dogecoin network. The tools build and inspect unsigned data; they never hold keys.
+Version 0.5.3, and the package is private. It has had no external security review. It is tested with unit tests in jsdom and checked in headless Chrome. The builder's optional endpoint has only been tried against fakes, and nothing has been run against the real Dogecoin network. The tools build and inspect unsigned data; they never hold keys.
 
 ## Contributing
 

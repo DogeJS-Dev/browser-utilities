@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.3 (2026-11-30)
+
+- Tools index: one Doge hint between the rows instead of two inside the text columns (the hints are larger now). Tools, bundles and CSP unchanged.
+
 ## Unreleased
 
 - The tools index (`/tools/`) uses the product pattern: a hero and one feature row per utility with a screenshot and an Open button. `shell()` accepts `hero` (a function returning the page head) and then loads `product.css`. The five tool pages are unchanged.

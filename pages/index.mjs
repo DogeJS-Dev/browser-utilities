@@ -30,16 +30,16 @@ const says = (text, { link, variant = '' } = {}) => {
   const size = variant.includes('top') ? 72 : variant.includes('in') ? 44 : 56;
   return `<aside class="pr-says ${variant}" aria-label="Doge says"><img class="pr-says-av" src="../images/doge-helper.webp" alt="" width="${size}" height="${size}" loading="lazy" decoding="async"><div class="pr-says-b"><p>${text}</p>${link ? `<a class="pr-says-go" href="${link[0]}">${link[1]}</a>` : ''}</div></aside>`;
 };
-const HINTS = {
-  address: says('A changed character fails the checksum, so this is a quick way to check an address when a typo worries you.', { variant: 'in' }),
-  builder: says('Look at the live summary before you export: it shows the totals, the fee and a fee guard. Very handy.', { variant: 'in r' }),
+// One hint between the rows (round AD3: the larger bubbles read better between rows than inside a text column).
+const AFTER = {
+  address: says('A changed character fails the checksum, so this is a quick check when a typo worries you.', { variant: 'sect' }),
 };
 const rows = TOOLS.map((t) => {
   const [head, text, bullets] = ROWS[t.slug];
   return `      <article class="pr-row" id="${t.slug}">
         <div class="pr-row-vis">${frame(t, false)}</div>
-        <div class="pr-row-text"><h3>${head}</h3><p>${text}</p><ul class="pr-ticks">${bullets.map((b) => `<li>${b}</li>`).join('')}</ul><p class="pr-cta"><a class="u-btn" href="${t.slug}/">Open ${t.name}</a></p>${HINTS[t.slug] || ''}</div>
-      </article>`;
+        <div class="pr-row-text"><h3>${head}</h3><p>${text}</p><ul class="pr-ticks">${bullets.map((b) => `<li>${b}</li>`).join('')}</ul><p class="pr-cta"><a class="u-btn" href="${t.slug}/">Open ${t.name}</a></p></div>
+      </article>${AFTER[t.slug] || ''}`;
 }).join('\n');
 
 export default {
