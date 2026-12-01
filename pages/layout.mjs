@@ -57,6 +57,7 @@ export const header = (up) => `<header class="top" id="site-top">
                 <li><a href="${up}donate/"><span class="nav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.6 12 20 12 20z"/></svg></span><span class="nav-txt"><span class="nav-t">Donate</span><span class="nav-d">A donation page with a live goal bar</span></span></a></li>
                 <li><a href="${up}vault/"><span class="nav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="12" r="3.5"/><path d="M12 8.5v-1.5M12 17v-1.5M8.5 12H7M17 12h-1.5"/></svg></span><span class="nav-txt"><span class="nav-t">Vault</span><span class="nav-d">Savings on paper, made offline</span></span></a></li>
                 <li><a href="${up}map/"><span class="nav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.5-6-10.5a6 6 0 0 1 12 0C18 15.5 12 21 12 21z"/><circle cx="12" cy="10.5" r="2"/></svg></span><span class="nav-txt"><span class="nav-t">Where to spend</span><span class="nav-d">Shops and services that take Dogecoin</span></span></a></li>
+                <li><a href="${up}shopify/"><span class="nav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span><span class="nav-txt"><span class="nav-t">Shopify</span><span class="nav-d">Take Dogecoin in your Shopify store</span></span></a></li>
               </ul>
             </div>
           </details>
@@ -101,7 +102,7 @@ export const footer = (up) => `<div class="artband" role="presentation"></div>
       </div>
       <div class="foot-col">
         <h2 class="foot-h">Apps</h2>
-        <ul><li><a href="${up}shop/">Shop</a></li><li><a href="${up}link/">Payment links</a></li><li><a href="${up}tip/">Tip jars</a></li><li><a href="${up}watch/">Watch</a></li><li><a href="${up}wallet/">Wallet</a></li><li><a href="${up}donate/">Donate</a></li><li><a href="${up}vault/">Vault</a></li><li><a href="${up}map/">Where to spend</a></li></ul>
+        <ul><li><a href="${up}shop/">Shop</a></li><li><a href="${up}link/">Payment links</a></li><li><a href="${up}tip/">Tip jars</a></li><li><a href="${up}watch/">Watch</a></li><li><a href="${up}wallet/">Wallet</a></li><li><a href="${up}donate/">Donate</a></li><li><a href="${up}vault/">Vault</a></li><li><a href="${up}map/">Where to spend</a></li><li><a href="${up}shopify/">Shopify</a></li></ul>
       </div>
       <div class="foot-col">
         <h2 class="foot-h">Developers</h2>
