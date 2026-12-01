@@ -144,7 +144,7 @@ export function initUnitsPage(): void {
 
   const tbody = $('policy-body');
   for (const r of policyTable()) {
-    tbody.append(h('tr', {}, h('td', { text: r.name }), h('td', {}, h('code', { text: r.constant })), h('td', { class: 't-num', text: r.amount }), h('td', {}, h('code', { text: r.source }))));
+    tbody.append(h('tr', {}, h('td', { text: r.name }), h('td', { attrs: { 'data-label': 'Constant' } }, h('code', { text: r.constant })), h('td', { class: 't-num', attrs: { 'data-label': 'Value' }, text: r.amount }), h('td', { attrs: { 'data-label': 'Source' } }, h('code', { text: r.source }))));
   }
   $('policy-source').textContent = SOURCE_NOTE;
 

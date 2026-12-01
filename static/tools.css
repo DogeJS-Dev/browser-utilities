@@ -340,3 +340,14 @@ footer .fine-strong{font-weight:700}
 .ui .t-pill .mark-text{min-width:0;overflow-wrap:anywhere}
 /* Round R1: phone touch targets */
 @media(max-width:620px){.ui .t-textbtn{min-height:44px;padding:10px 4px}.ui .t-chip{min-height:44px}.ui .t-item input[type=text],.ui .t-item textarea{min-height:44px}}
+
+/* 0.5.4: the policy table becomes one card per row on phones (no sideways scrolling) */
+@media (max-width:620px){
+  .ui .t-stack table,.ui .t-stack tbody,.ui .t-stack tr,.ui .t-stack td{display:block;width:auto}
+  .ui .t-stack thead{display:none}
+  .ui .t-stack tr{padding:10px 0;border-bottom:1px solid var(--line)}
+  .ui .t-stack tr:last-child{border-bottom:0}
+  .ui .t-stack td{border:0;padding:3px 14px;text-align:left;white-space:normal;overflow-wrap:anywhere}
+  .ui .t-stack td:first-child{font-weight:700}
+  .ui .t-stack td[data-label]::before{content:attr(data-label) ": ";font-weight:700;color:var(--ink)}
+}

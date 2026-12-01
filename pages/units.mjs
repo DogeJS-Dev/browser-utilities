@@ -47,7 +47,7 @@ export default {
       <h2>Dogecoin Core&rsquo;s numbers</h2>
       <p>Dogecoin Core&rsquo;s defaults, in the version DogeJS Core was written against, with the place in Core&rsquo;s source where each comes from. The table is generated from DogeJS Core&rsquo;s constants. Node operators can change all of these.</p>
       <noscript><p class="u-help">The table is drawn by the page&rsquo;s script, which is switched off here.</p></noscript>
-      <div class="u-tablewrap"><table>
+      <div class="u-tablewrap t-stack"><table>
         <caption class="sr-only">Dogecoin Core fee and policy defaults with source references</caption>
         <thead><tr><th scope="col">What</th><th scope="col">Constant</th><th scope="col">Value</th><th scope="col">Source in Dogecoin Core</th></tr></thead>
         <tbody id="policy-body"></tbody>

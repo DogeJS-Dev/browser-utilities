@@ -1,6 +1,6 @@
 {
   "name": "@dogejs/webtools",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "Static browser utilities for Dogecoin layer 1: transaction decoder and builder, multisig coordinator.",
   "keywords": [
     "dogecoin",

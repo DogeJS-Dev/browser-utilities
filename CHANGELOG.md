@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.4 (2026-12-01)
+
+### Changed
+- Units and fees: the Dogecoin Core defaults table shows one card per row on phones (labels Constant, Value, Source) instead of scrolling sideways. Numbers and sources unchanged.
+
 ## 0.5.3 (2026-11-30)
 
 - Tools index: one Doge hint between the rows instead of two inside the text columns (the hints are larger now). Tools, bundles and CSP unchanged.
