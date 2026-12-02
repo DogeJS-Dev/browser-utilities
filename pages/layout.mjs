@@ -127,6 +127,10 @@ export const footer = (up) => `<div class="artband" role="presentation"></div>
       </div>
     </div>
   </div>
+<a class="tipfab" href="${up}t/#1.WyJtIiwiREpLWllmcXd2RTNkc1ppWVVwWFUxS1N5NDltTmhiUFNQTCIsIlRpcCBEb2dlSlMiLCJEb2dlSlMgaXMgZnJlZSBhbmQgb3BlbiBzb3VyY2UuIFRpcHMga2VlcCBpdCBnb2luZy4gbXVjaCB0aGFua3MhIiwiIiwiMTAiLCI1MCIsIjI1MCIsImdvbGQiLCJEIiwwLCIiXXO4L9E" aria-label="Tip the DogeJS project in Dogecoin">
+  <span class="tipfab-say" aria-hidden="true"><img src="${up}images/doge-helper.webp" alt="" width="52" height="52" loading="lazy" decoding="async"><span>such kind. tips keep DogeJS free. much thanks!</span></span>
+  <span class="tipfab-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.6 12 20 12 20z"/></svg><b>Tip</b></span>
+</a>
 </footer>`;
 // END site chrome
 
