@@ -116,7 +116,7 @@ export const footer = (up) => `<div class="artband" role="presentation"></div>
       </div>
       <div class="foot-col">
         <h2 class="foot-h">Project</h2>
-        <ul><li><a href="https://github.com/DogeJS-Dev">GitHub</a></li><li><a href="mailto:hello@dogejs.com">hello@dogejs.com</a></li><li><a href="${up}#dogecoin">What is Dogecoin?</a></li></ul>
+        <ul><li><a href="https://github.com/DogeJS-Dev">GitHub</a></li><li><a href="${up}verified/">Verified list</a></li><li><a href="mailto:hello@dogejs.com">hello@dogejs.com</a></li><li><a href="${up}#dogecoin">What is Dogecoin?</a></li></ul>
       </div>
     </nav>
     <div class="foot-end">
