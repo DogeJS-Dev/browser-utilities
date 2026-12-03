@@ -110,7 +110,7 @@ export function initMultisigPage(): void {
   const outShare = $('out-share');
   const createFileStatus = $('create-file-status');
   const dl = new DownloadLink('Save descriptor (.json)');
-  const network = (): 'mainnet' | 'testnet' => (netRadios.find((r) => r.checked)?.value === 'mainnet' ? 'mainnet' : 'testnet');
+  const network = (): 'mainnet' | 'testnet' => (netRadios.find((r) => r.checked)?.value === 'testnet' ? 'testnet' : 'mainnet');
   const showEmpty = (el: HTMLElement, title: string, hint: string): void => {
     clear(el);
     el.append(emptyState(title, hint));

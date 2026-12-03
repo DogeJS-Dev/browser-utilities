@@ -24,7 +24,7 @@ export default {
           ${field('keys', 'Public keys (hex), one per line', '<textarea id="keys" rows="5" autocomplete="off" spellcheck="false" placeholder="02...&#10;03...&#10;02..." aria-describedby="keys-hint"></textarea>', 'Ask each co-signer for their public key (66 hex digits), up to 15 keys. Public keys only: this page never needs a private key or recovery phrase.')}
           <div class="t-grid2">
             ${field('m', 'Signatures required (m)', '<input id="m" type="text" inputmode="numeric" autocomplete="off" value="2">')}
-            <div class="t-field">${segmented('net', 'Network', [['testnet', 'Testnet', true], ['mainnet', 'Mainnet']])}</div>
+            <div class="t-field">${segmented('net', 'Network', [['mainnet', 'Mainnet', true], ['testnet', 'Testnet']])}</div>
           </div>
           <div class="t-check"><input id="sort" type="checkbox"><label for="sort">Sort the keys (BIP 67), so their order does not matter</label></div>
           ${dropZone('create', 'or drop a multisig descriptor here (.json)')}

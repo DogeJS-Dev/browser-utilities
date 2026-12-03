@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.5 (2026-12-02)
+
+### Changed
+- Transaction builder and Multisig: Mainnet is now the network selected when the page opens. Testnet is still one tap away.
+
 ## 0.5.4 (2026-12-01)
 
 ### Changed

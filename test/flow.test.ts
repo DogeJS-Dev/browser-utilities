@@ -49,7 +49,7 @@ describe('visual model from a decoded transaction', () => {
 });
 
 describe('visual model from a built transaction', () => {
-  const r = buildUnsigned({ ...emptyForm(), utxos: [{ ...emptyUtxoRow(), vout: '0', prevTxHex: f.fundingHex }], outputs: [{ address: f.addr.B, amountDoge: '10', feeFromAmount: true }], changeAddress: f.addr.A });
+  const r = buildUnsigned({ ...emptyForm(), network: 'testnet', utxos: [{ ...emptyUtxoRow(), vout: '0', prevTxHex: f.fundingHex }], outputs: [{ address: f.addr.B, amountDoge: '10', feeFromAmount: true }], changeAddress: f.addr.A });
   if (!r.ok) throw new Error('x');
   const flow = builtToFlow(r);
   it('names payments and change, marks verified values, and shows what an output paid of the fee', () => {

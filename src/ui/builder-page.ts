@@ -274,7 +274,7 @@ export function initBuilderPage(): void {
   let lastAnnounced = '';
   let refreshChips = (): void => undefined;
 
-  const network = (): BuilderNetwork => (netRadios.find((r) => r.checked)?.value === 'mainnet' ? 'mainnet' : 'testnet');
+  const network = (): BuilderNetwork => (netRadios.find((r) => r.checked)?.value === 'testnet' ? 'testnet' : 'mainnet');
   const mode = (): BuilderMode => (modeRadios.find((r) => r.checked)?.value === 'sweep' ? 'sweep' : 'payments');
   const readForm = (): BuilderForm => ({
     network: network(),

@@ -32,6 +32,7 @@ const net = getNetwork('testnet');
 function form(over: Partial<BuilderForm> = {}): BuilderForm {
   return {
     ...emptyForm(),
+    network: 'testnet',
     utxos: [{ ...emptyUtxoRow(), vout: '0', prevTxHex: f.fundingHex }],
     outputs: [{ address: f.addr.B, amountDoge: '10' }],
     changeAddress: f.addr.A,

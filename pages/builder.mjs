@@ -16,7 +16,7 @@ export default {
     <div class="u-card flat t-in">
       <form id="builder-form" novalidate>
         <div class="t-toolbar">
-          ${segmented('net', 'Network', [['testnet', 'Testnet', true], ['mainnet', 'Mainnet']])}
+          ${segmented('net', 'Network', [['mainnet', 'Mainnet', true], ['testnet', 'Testnet']])}
           ${segmented('mode', 'What to send', [['payments', 'Amounts I list', true], ['sweep', 'Everything to one address']], 'mode')}
         </div>
         <p id="mainnet-banner" class="u-help" hidden>Mainnet selected: amounts are real DOGE.</p>

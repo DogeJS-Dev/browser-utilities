@@ -77,7 +77,7 @@ export function emptyOutputRow(): OutputRow {
 }
 export function emptyForm(): BuilderForm {
   return {
-    network: 'testnet',
+    network: 'mainnet',
     utxos: [emptyUtxoRow()],
     outputs: [emptyOutputRow()],
     opReturn: '',

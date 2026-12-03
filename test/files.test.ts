@@ -75,7 +75,7 @@ describe('older descriptors', () => {
 
 describe('a file moves between the pages', () => {
   const build = () => {
-    const r = buildUnsigned({ ...emptyForm(), utxos: [{ ...emptyUtxoRow(), vout: '1', prevTxHex: f.fundingHex, redeemScript: hex(f.redeem) }], outputs: [{ address: f.addr.D, amountDoge: '12' }], changeAddress: f.msAddress });
+    const r = buildUnsigned({ ...emptyForm(), network: 'testnet', utxos: [{ ...emptyUtxoRow(), vout: '1', prevTxHex: f.fundingHex, redeemScript: hex(f.redeem) }], outputs: [{ address: f.addr.D, amountDoge: '12' }], changeAddress: f.msAddress });
     if (!r.ok) throw new Error(r.errors.map((e) => e.message).join());
     return r;
   };
@@ -121,7 +121,7 @@ describe('a file moves between the pages', () => {
   it('combining refuses a different transaction and a lone file', () => {
     const r = build();
     const a = openTxFile(r.json).file;
-    const other = buildUnsigned({ ...emptyForm(), utxos: [{ ...emptyUtxoRow(), vout: '1', prevTxHex: f.fundingHex, redeemScript: hex(f.redeem) }], outputs: [{ address: f.addr.D, amountDoge: '13' }], changeAddress: f.msAddress });
+    const other = buildUnsigned({ ...emptyForm(), network: 'testnet', utxos: [{ ...emptyUtxoRow(), vout: '1', prevTxHex: f.fundingHex, redeemScript: hex(f.redeem) }], outputs: [{ address: f.addr.D, amountDoge: '13' }], changeAddress: f.msAddress });
     if (!other.ok) throw new Error('x');
     const b = openTxFile(other.json).file;
     expect(() => combineIntoFile([{ kind: 'file', name: 'a', file: a }, { kind: 'file', name: 'b', file: b }])).toThrow(/same unsigned transaction|different transaction/);

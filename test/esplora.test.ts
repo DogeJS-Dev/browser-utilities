@@ -46,7 +46,7 @@ describe('loadUtxosFromEndpoint (mocked fetch; nothing real is contacted)', () =
     expect(r.skipped).toEqual([]);
     expect(r.endpointHost).toBe('explorer.example');
     expect(calls.every((c) => c.startsWith('https://explorer.example/api/'))).toBe(true);
-    const out = buildUnsigned({ ...emptyForm(), utxos: r.rows, outputs: [{ address: f.addr.B, amountDoge: '10' }], changeAddress: f.addr.A });
+    const out = buildUnsigned({ ...emptyForm(), network: 'testnet', utxos: r.rows, outputs: [{ address: f.addr.B, amountDoge: '10' }], changeAddress: f.addr.A });
     expect(out.ok).toBe(true);
   });
   it('skips a coin whose server-stated value disagrees with the transaction', async () => {
