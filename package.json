@@ -33,7 +33,7 @@
     "build:site": "node build.mjs --site"
   },
   "dependencies": {
-    "@dogejs/backends": "github:DogeJS-Dev/backends#v0.3.0",
+    "@dogejs/backends": "github:DogeJS-Dev/backends#v0.4.0",
     "@dogejs/core": "github:DogeJS-Dev/core#v0.4.1"
   },
   "devDependencies": {
