@@ -60,6 +60,7 @@ export const header = (up) => `<header class="top" id="site-top">
                 <li><a href="${up}shopify/"><span class="nav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span><span class="nav-txt"><span class="nav-t">Shopify</span><span class="nav-d">Take Dogecoin in your Shopify store</span></span></a></li>
                 <li><a href="${up}swap/"><span class="nav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></span><span class="nav-txt"><span class="nav-t">Everything to Doge</span><span class="nav-d">Swap other coins into Dogecoin</span></span></a></li>
                 <li><a href="${up}moon/"><span class="nav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z"/></svg></span><span class="nav-txt"><span class="nav-t">Doge Moon</span><span class="nav-d">Live Dogecoin price, chart and study tools</span></span></a></li>
+                <li><a href="${up}os/"><span class="nav-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H4zM8 20h8M12 16v4M8 9l2.5 2.5L8 14M13 14h3"/></svg></span><span class="nav-txt"><span class="nav-t">Zoomies</span><span class="nav-d">Launch and swap on DogeOS. Coming soon</span></span></a></li>
               </ul>
             </div>
           </details>
@@ -104,7 +105,7 @@ export const footer = (up) => `<div class="artband" role="presentation"></div>
       </div>
       <div class="foot-col">
         <h2 class="foot-h">Apps</h2>
-        <ul><li><a href="${up}shop/">Shop</a></li><li><a href="${up}link/">Payment links</a></li><li><a href="${up}tip/">Tip jars</a></li><li><a href="${up}watch/">Watch</a></li><li><a href="${up}wallet/">Wallet</a></li><li><a href="${up}donate/">Donate</a></li><li><a href="${up}vault/">Vault</a></li><li><a href="${up}map/">Where to spend</a></li><li><a href="${up}shopify/">Shopify</a></li><li><a href="${up}swap/">Everything to Doge</a></li><li><a href="${up}moon/">Doge Moon</a></li></ul>
+        <ul><li><a href="${up}shop/">Shop</a></li><li><a href="${up}link/">Payment links</a></li><li><a href="${up}tip/">Tip jars</a></li><li><a href="${up}watch/">Watch</a></li><li><a href="${up}wallet/">Wallet</a></li><li><a href="${up}donate/">Donate</a></li><li><a href="${up}vault/">Vault</a></li><li><a href="${up}map/">Where to spend</a></li><li><a href="${up}shopify/">Shopify</a></li><li><a href="${up}swap/">Everything to Doge</a></li><li><a href="${up}moon/">Doge Moon</a></li><li><a href="${up}os/">Zoomies (DogeOS)</a></li></ul>
       </div>
       <div class="foot-col">
         <h2 class="foot-h">Developers</h2>
